@@ -10,4 +10,3 @@ My first machine learning script: 1D linear regression using gradient descent fr
 ```bash
 pip install -r requirements.txt
 python src/01_linear_regression_gd.py
-![Linear regression fit](results/fit_plot.png)
