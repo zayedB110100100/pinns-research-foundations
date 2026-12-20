@@ -1,0 +1,3 @@
+### `requirements.txt`
+```text
+matplotlib>=3.7
