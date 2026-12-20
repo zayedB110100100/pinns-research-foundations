@@ -7,6 +7,7 @@ My first machine learning script: 1D linear regression using gradient descent fr
 - `results/fit_plot.png`: Plot of the data points and fitted line (generated when you run the script).
 
 ## How to Run
+![Linear regression fit](results/fit_plot.png)
 ```bash
 pip install -r requirements.txt
 python src/01_linear_regression_gd.py
